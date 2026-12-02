@@ -1,0 +1,9 @@
+youtube-transcript-api
+langchain
+langchain-community
+langchain-chroma
+langchain-google-genai
+chromadb
+streamlit
+python-dotenv
+requests
